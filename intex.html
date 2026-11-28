@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZLOY COFFEE — Enerji, Xarakter və Tam Menyu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-meter" id="topMeter"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav-row">
+      <a href="#" class="brand">
+        <span class="brand-badge">Z</span>
+        <div>
+          <strong>ZLOY COFFEE</strong>
+          <small>BAKIDA XARAKTERLİ QƏHVƏ</small>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#menyu">Menyu</a>
+        <a href="#filiallar">Filiallar</a>
+        <a href="#rezervasiya">Rezervasiya</a>
+      </nav>
+
+      <button class="cart-pill" id="openCart">
+        <span>Səbət</span>
+        <b id="cartCount">0</b>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-left anim-rise">
+        <span class="tag">ZLOY COFFEE • BAKU</span>
+        <h1>
+          Sıradan qəhvə yox —
+          <span>xarakterli enerji</span>
+          və buz kimi təravət.
+        </h1>
+        <p class="slogan">
+          “Sərt xarakter, dərin dad — günün ritmini səninlə saxlayan qəhvə.”
+        </p>
+        <p class="hero-desc">
+          İsti klassik və imza içkilərdən soyuq 500 ml seçimlərə qədər bütün menyu
+          buradadır. Səbətinə əlavə et, filialı seç və sifarişini birbaşa
+          həmin filialın WhatsApp-ına göndər.
+        </p>
+        <div class="hero-actions">
+          <a href="#menyu" class="btn btn-fire">Menyuya bax</a>
+          <a href="#rezervasiya" class="btn btn-line">Masa rezerv et</a>
+        </div>
+      </div>
+
+      <div class="hero-right anim-rise delay-1">
+        <div class="hero-photo-box float-card">
+          <img
+            src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=80"
+            alt="Zloy Coffee espresso və atmosfer"
+            class="slow-pan"
+          />
+          <div class="hero-note">
+            <span>HOT & ICE • 500 ML</span>
+            <strong>Zloy Raf, Matcha & Limonad Zloy</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Atmosphere & Signature Quote Strip -->
+  <section class="section section-light" id="atmosfer">
+    <div class="container">
+      <div class="quote-banner reveal">
+        <span class="kicker">MƏKANIN RUHU</span>
+        <blockquote>
+          “Tünd qəhvənin cəsarəti, isti işıqların rahatlığı və dostlarla uzanan söhbətlərin məkanı.”
+        </blockquote>
+        <p>
+          Zloy Coffee interyeri tünd qovrulmuş dənələrin dərinliyini isti kəhrəba və
+          od çalarları ilə birləşdirir: həm tez bir enerji fasiləsi, həm də axşam
+          görüşləri üçün canlı, dinamik və səmimi ab-hava yaradır.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="section" id="menyu">
+    <div class="container">
+      <div class="sec-top reveal">
+        <div>
+          <span class="kicker-fire">RƏSMİ MENYU</span>
+          <h2>İSTİ (HOT) və SOYUQ (ICE)</h2>
+        </div>
+        <p>Bütün məhsullar, ölçülər və qiymətlər (₼) menyuya uyğun əlavə edilib.</p>
+      </div>
+
+      <div class="filter-bar reveal" id="filterBar">
+        <button class="f-btn active" data-group="all">Hamısı</button>
+        <button class="f-btn" data-group="hot">İSTİ (HOT)</button>
+        <button class="f-btn" data-group="ice">SOYUQ (ICE)</button>
+      </div>
+
+      <div class="menu-container" id="menuContainer"></div>
+    </div>
+  </section>
+
+  <!-- Branches Section -->
+  <section class="section section-light" id="filiallar">
+    <div class="container">
+      <div class="sec-top reveal">
+        <div>
+          <span class="kicker">FİLİALLAR</span>
+          <h2>Ünvanlar, Nömrələr və Reytinq</h2>
+        </div>
+        <p>Sifariş göndərərkən və ya yaxınlaşarkən uyğun filialı seçə bilərsən.</p>
+      </div>
+
+      <div class="branches-grid" id="branchesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section class="section" id="rezervasiya">
+    <div class="container">
+      <div class="res-box reveal">
+        <div class="res-info">
+          <span class="kicker-fire">REZERVASİYA</span>
+          <h2>Masa Rezerv Et</h2>
+          <p>
+            Filialı, tarixi, saatı və qonaq sayını seç — rezervasiya sorğusu seçdiyin
+            filialın WhatsApp nömrəsinə hazır mesaj kimi göndərilsin.
+          </p>
+        </div>
+
+        <form class="res-form" id="resForm">
+          <div class="form-row">
+            <label>
+              Filial seç
+              <select id="resBranch"></select>
+            </label>
+            <label>
+              Adın
+              <input type="text" id="resName" placeholder="Məs: Əli" required />
+            </label>
+          </div>
+
+          <div class="form-row three">
+            <label>
+              Tarix
+              <input type="date" id="resDate" required />
+            </label>
+            <label>
+              Saat
+              <input type="time" id="resTime" value="19:30" required />
+            </label>
+            <label>
+              Nəfər sayı
+              <select id="resGuests">
+                <option value="2 nəfər">2 nəfər</option>
+                <option value="3 nəfər">3 nəfər</option>
+                <option value="4 nəfər">4 nəfər</option>
+                <option value="5+ nəfər">5+ nəfər</option>
+              </select>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-fire full">
+            Seçilmiş filiala WhatsApp ilə rezerv göndər
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container foot-row">
+      <strong>ZLOY COFFEE • BAKU</strong>
+      <span>“Sərt xarakter, dərin dad.”</span>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer with Branch Selector -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer">
+    <div class="drawer-head">
+      <h3>Sifariş Səbəti</h3>
+      <button id="closeCart">✕</button>
+    </div>
+
+    <div class="branch-picker">
+      <label for="orderBranchSelect">Sifariş göndəriləcək filial:</label>
+      <select id="orderBranchSelect"></select>
+      <small id="orderBranchMeta"></small>
+    </div>
+
+    <div class="drawer-list" id="cartList"></div>
+
+    <div class="drawer-foot">
+      <div class="sum-row">
+        <span>Cəmi:</span>
+        <strong id="cartTotal">0 ₼</strong>
+      </div>
+      <button class="btn btn-fire full" id="sendOrderWa">
+        Seçilmiş filialın WhatsApp-ına göndər
+      </button>
+      <button class="btn btn-line full" id="clearCart">Səbəti təmizlə</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
